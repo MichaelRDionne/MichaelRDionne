@@ -41,7 +41,7 @@ Five repos carry most of the signal:
 - Runnable Python demos with public unit tests and GitHub Actions checks.
 - A [weekly automated eval with a public results dashboard](https://michaelrdionne.github.io/prompt-eval-harness/), a static-site build, and consulting-review visuals.
 - Public safety boundary: synthetic data only, no PHI, no production clinical exports.
-- Fast review path: [`docs/portfolio-walkthrough.md`](docs/portfolio-walkthrough.md) · Status: [`docs/portfolio-status.md`](docs/portfolio-status.md) · Learning shortlist: [`docs/repo-learning-shortlist.md`](docs/repo-learning-shortlist.md)
+- Fast review path: [`docs/recruiter-quick-scan.md`](docs/recruiter-quick-scan.md) · Walkthrough: [`docs/portfolio-walkthrough.md`](docs/portfolio-walkthrough.md) · Status: [`docs/portfolio-status.md`](docs/portfolio-status.md) · Learning shortlist: [`docs/repo-learning-shortlist.md`](docs/repo-learning-shortlist.md)
 
 ## Visual showcase
 
