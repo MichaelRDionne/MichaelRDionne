@@ -20,6 +20,10 @@ Near-term public build targets.
 
 ## Shipped since the last revision
 
+- `prompt-eval-harness`: shipped 30-case `frontier_v2.jsonl` (`15 dev`, `15 held_out`), critical-failure gating, mock-history isolation, and `docs/rejected-prompt-optimization.md`.
+- `clinical-note-eval`: expanded to 40 synthetic notes (`20 dev`, `20 held_out`), added `omissions`/`hallucinated_meds`/`passed_safety_gate`, `--offline-demo`, and offline pytest CI.
+- `clinical-agent-skills`: shipped executable `reference/approval_gate.py` with fail-closed JSONL decision trace and 10 unit tests.
+- `medical-ai-consulting-playbook`: shipped reproducible fictional vendor assessment (`examples/fictional-vendor-assessment/VENDOR-ASSESSMENT.md`) with automatic NO-GO gate.
 - The weekly eval broke and was repaired. A 1.0 release of the model SDK dropped `temperature` from the client signature, and an unpinned install picked it up mid-series, so the job raised a `TypeError` before any request went out. The setting moved to `extra_body` rather than being deleted — every live row in the results series was measured at temperature 0, and dropping it would have kept the job green while silently changing the measurement. The install is now pinned to the major version. The eval has produced a live row every week since, with no further breaks.
 - The eval and test workflows moved to Node 24 action versions.
 - Five agent skills and a session-handoff command were re-synced from their private originals, and the change-control skill gained a regression-harness gate.

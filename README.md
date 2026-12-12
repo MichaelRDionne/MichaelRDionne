@@ -68,18 +68,21 @@ Five repos carry most of the signal:
 ## Work you can verify
 
 - [AI evaluation](https://github.com/MichaelRDionne/prompt-eval-harness)
-  — Compare baseline and hardened prompts against deterministic checks.
-  December 2026 added per-case shortfall tracking. Weekly benchmark
-  runs are automated. The acceptance threshold remains provisional.
+  — Compare baseline and hardened prompts against deterministic checks,
+  including the 30-case `frontier_v2.jsonl` suite and critical-failure
+  gating. Weekly benchmark runs are automated.
 
 - [Clinical evaluation](https://github.com/MichaelRDionne/clinical-note-eval)
-  — Two recorded evaluations on ten entirely synthetic psychiatric
-  notes. Both recorded zero dose errors and 0.75 medication exact
-  match. The benchmark is exploratory.
+  — 40 entirely synthetic psychiatric notes (`20 dev`, `20 held_out`)
+  scoring dose errors, omissions, and hallucinations with offline CI.
 
 - [Agent safeguards](https://github.com/MichaelRDionne/clinical-agent-skills)
-  — Inspect the approval rules, escalation boundaries and change
-  controls behind human-supervised AI workflows.
+  — Inspect the approval rules, escalation boundaries, and executable
+  `reference/approval_gate.py` behind human-supervised AI workflows.
+
+- [Consulting assessment](https://github.com/MichaelRDionne/medical-ai-consulting-playbook)
+  — Reproducible fictional vendor assessment with automatic **NO-GO**
+  enforcement on any critical failure or dose error.
 
 - [Movement analysis](https://github.com/MichaelRDionne/tremor-ruler)
   — Experimental measurement of rhythmic movement with explicit
