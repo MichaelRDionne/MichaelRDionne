@@ -65,11 +65,28 @@ Five repos carry most of the signal:
 
 - **[medical-ai-consulting-playbook](https://github.com/MichaelRDionne/medical-ai-consulting-playbook)** — checklists and templates for deciding whether an AI workflow belongs in a clinic at all: PHI safety, human-review design, model evaluation, and sanitized examples of the clinic-day automation suite I run in my own practice.
 
-## Now building
+## Work you can verify
 
-- [tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler): the MediaPipe landmark-extraction layer is validated end-to-end on real video; next up is an AIMS-adjacent movement screen.
-- [prompt-eval-harness](https://github.com/MichaelRDionne/prompt-eval-harness): hardening the frontier test suite. The live series sits one test case from the ceiling, which leaves too little room for the suite to show a regression. Weekly rows are in [`benchmarks/results.jsonl`](https://github.com/MichaelRDionne/prompt-eval-harness/blob/master/benchmarks/results.jsonl).
-- Medical AI consulting artifacts that show decision quality, safety boundaries, and workflow judgment.
+- [AI evaluation](https://github.com/MichaelRDionne/prompt-eval-harness)
+  — Compare baseline and hardened prompts against deterministic checks,
+  including the 30-case `frontier_v2.jsonl` suite and critical-failure
+  gating. Weekly benchmark runs are automated.
+
+- [Clinical evaluation](https://github.com/MichaelRDionne/clinical-note-eval)
+  — 40 entirely synthetic psychiatric notes (`20 dev`, `20 held_out`)
+  scoring dose errors, omissions, and hallucinations with offline CI.
+
+- [Agent safeguards](https://github.com/MichaelRDionne/clinical-agent-skills)
+  — Inspect the approval rules, escalation boundaries, and executable
+  `reference/approval_gate.py` behind human-supervised AI workflows.
+
+- [Consulting assessment](https://github.com/MichaelRDionne/medical-ai-consulting-playbook)
+  — Reproducible fictional vendor assessment with automatic **NO-GO**
+  enforcement on any critical failure or dose error.
+
+- [Movement analysis](https://github.com/MichaelRDionne/tremor-ruler)
+  — Experimental measurement of rhythmic movement with explicit
+  signal-quality checks. No diagnostic or screening claims.
 
 Roadmap detail: [`docs/current-build-roadmap.md`](docs/current-build-roadmap.md) · automated weekly maintenance rules: [`docs/weekly-portfolio-maintenance.md`](docs/weekly-portfolio-maintenance.md)
 
