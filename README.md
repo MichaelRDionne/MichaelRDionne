@@ -84,6 +84,11 @@ Five repos carry most of the signal:
   — Reproducible fictional vendor assessment with automatic **NO-GO**
   enforcement on any critical failure or dose error.
 
+- [Clinical FHIR triage service](https://github.com/MichaelRDionne/clinical-fhir-triage-service)
+  — Containerized FastAPI service enforcing ASR canary, dose-range,
+  prompt-injection, and operator-approval gates on synthetic FHIR R4
+  Bundles, with OpenAPI schema and latency benchmarks.
+
 - [Movement analysis](https://github.com/MichaelRDionne/tremor-ruler)
   — Experimental measurement of rhythmic movement with explicit
   signal-quality checks. No diagnostic or screening claims.
