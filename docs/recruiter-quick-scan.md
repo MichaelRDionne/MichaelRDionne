@@ -1,25 +1,22 @@
-# Recruiter Quick Scan
+# Clinical AI & Safety Verification Overview
 
-## Role Fit
+## Research & Engineering Focus
 
-Best-fit roles:
-
-- Medical AI consultant
-- Clinical AI workflow specialist
-- Healthcare operations automation builder
-- AI product consultant for clinician-facing tools
-- Human-in-the-loop AI systems evaluator
+- Deterministic evaluation harnesses for clinical and high-stakes LLM workflows
+- Longitudinal psychiatric record reconciliation and medication safety gates
+- Silent failure detection (ASR phonetic drift, archive completeness, prompt injection)
+- Human-in-the-loop approval boundaries and fail-closed audit logging
 
 ## Proof Points
 
-- Built synthetic clinical workflow demos instead of publishing sensitive clinical material.
+- Built 100% synthetic clinical workflow benchmarks and safety-gate services instead of publishing sensitive clinical material.
 - Created care-coordination routing examples that separate operational tasks from clinician review.
-- Wrote a consulting playbook with PHI safety, workflow intake, and model-evaluation checklists.
-- Consolidated older bootcamp work so the public profile foregrounds current AI/healthcare work.
+- Wrote a clinical AI safety playbook with PHI boundaries, workflow intake, and model-evaluation checklists.
+- Maintained automated CI and public scorecards across core evaluation repositories.
 
-## Discussion Hooks
+## Technical Themes
 
-- How AI can reduce documentation burden without making clinical decisions.
-- How to evaluate LLM outputs in workflows where missing context matters.
-- How to build synthetic demos that show product skill without exposing PHI.
-- How clinical background changes product judgment in AI workflow design.
+- How AI can reduce documentation burden without making autonomous clinical decisions.
+- How to evaluate LLM outputs in workflows where missing context or formulation differences matter.
+- How to build synthetic verification suites that prove safety properties without exposing PHI.
+- How clinical domain judgment shapes deterministic guardrails in AI workflow design.

@@ -26,7 +26,7 @@ Five repos carry most of the signal:
 
 - **[clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills)** — the rulebook I run AI agents under in my own clinical practice, pseudonymized for public reuse. Every hard rule ships with the real incident that created it. MIT — fork and adapt.
 
-- **[clinical-note-eval](https://github.com/MichaelRDionne/clinical-note-eval)** — I wrote the answer key for an AI that reads a psych visit note and lists the problems and the meds. A wrong dose is a fail. Last run: every dose right; they still lost points for sloppy wording. Ten made-up notes, no real patients.
+- **[clinical-note-eval](https://github.com/MichaelRDionne/clinical-note-eval)** — gold-label extraction eval for psych visit notes. A wrong dose is a fail. 40 synthetic notes (cases 1–10 authored by a board-certified PMHNP; cases 11–40 synthetic expansion), formulation- & depot-aware dose guardrail, no real patients.
 
 ## Selected writing
 
@@ -69,8 +69,8 @@ Five repos carry most of the signal:
 
 - [AI evaluation](https://github.com/MichaelRDionne/prompt-eval-harness)
   — Compare baseline and hardened prompts against deterministic checks,
-  including the 30-case `frontier_v2.jsonl` suite and critical-failure
-  gating. Weekly benchmark runs are automated.
+  including the 30-case `frontier_v2.jsonl` suite (offline/on-demand) and
+  critical-failure gating. Weekly automated live CI tracks the 10-case `v1` series.
 
 - [Clinical evaluation](https://github.com/MichaelRDionne/clinical-note-eval)
   — 40 entirely synthetic psychiatric notes (`20 dev`, `20 held_out`)
