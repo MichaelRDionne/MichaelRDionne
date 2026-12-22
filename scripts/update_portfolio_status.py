@@ -17,6 +17,7 @@ ACTIVE_REPOS = [
     "prompt-eval-harness",
     "clinical-agent-skills",
     "clinical-note-eval",
+    "clinical-fhir-triage-service",
     "intake-manifest",
     "caption-canary",
     "tremor-ruler",
@@ -25,13 +26,13 @@ ACTIVE_REPOS = [
     "ai-site-build-showcase",
     "medical-ai-consulting-playbook",
     "windows-second-brain-starter",
-    "Cybersecurity-Portfolio",
 ]
 
 PRIORITY_REPOS = {
     "prompt-eval-harness": "Evaluation-first prompt development, live weekly dashboard",
     "clinical-agent-skills": "Agent skills and slash commands with change-control gates",
-    "clinical-note-eval": "Clinician-authored gold labels for note extraction, synthetic notes",
+    "clinical-note-eval": "40 synthetic psychiatric notes + formulation-aware dose guardrail",
+    "clinical-fhir-triage-service": "Containerized FastAPI FHIR R4 clinical safety-gate service",
     "intake-manifest": "Deterministic records-intake manifest with a fail-loud count tripwire",
     "caption-canary": "Silently-failed transcript detection",
     "tremor-ruler": "Coin-calibrated smartphone-video tremor quantification",
@@ -40,7 +41,6 @@ PRIORITY_REPOS = {
     "ai-site-build-showcase": "Live AI-assisted site gallery",
     "medical-ai-consulting-playbook": "Consulting guardrails and review templates",
     "windows-second-brain-starter": "Windows note-vault and agent bootstrap kit",
-    "Cybersecurity-Portfolio": "Cybersecurity background",
 }
 
 
