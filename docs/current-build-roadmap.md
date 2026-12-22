@@ -2,6 +2,11 @@
 
 Near-term public build targets.
 
+## PsychBench (Longitudinal Clinical Reconciliation)
+
+- Expand `psychbench` from `v0.2.0` pilot (`10 dev` / `10` private SHA-256-committed `held_out` charts) to `v0.3` (`50+` charts) after publishing initial GA multi-provider `single-pass` vs `gated-loop` results.
+- Keep all charts written from scratch with zero real-patient composites and zero PHI.
+
 ## Prompt Eval Harness
 
 - harden the frontier suite so the baseline lands in a discriminating range, then settle the provisional 0.75 gate. The hardened prompt sits one test case from the ceiling: the live series clusters at 0.9615, with one run at 1.0. A suite where one test case separates a good run from a perfect one has little room left to show a regression or an improvement, and this item is the fix for that. Current rows, each with the baseline it ran against, are in `benchmarks/results.jsonl`.
@@ -20,6 +25,8 @@ Near-term public build targets.
 
 ## Shipped since the last revision
 
+- `psychbench` (`v0.2.0`): shipped longitudinal 5-artifact psychiatric reconciliation benchmark (`10` public `dev` + `10` private SHA-256-committed `held_out` charts), parameterized clinical invariant gates, `verify_model_output()` closed-loop verifier, Anthropic/OpenAI/Gemini `eval` CLI, and Wilson 95% CIs + paired McNemar exact tests.
+- `clinical-fhir-triage-service`: added brand-name, oral formulation-specific (`IR`/`SR`/`XL`/`ER`/`DR`), and fail-closed depot/LAI guardrail parity.
 - `prompt-eval-harness`: shipped 30-case `frontier_v2.jsonl` (`15 dev`, `15 held_out`), critical-failure gating, mock-history isolation, and `docs/rejected-prompt-optimization.md`.
 - `clinical-note-eval`: expanded to 40 synthetic notes (`20 dev`, `20 held_out`), added `omissions`/`hallucinated_meds`/`passed_safety_gate`, `--offline-demo`, and offline pytest CI.
 - `clinical-agent-skills`: shipped executable `reference/approval_gate.py` with fail-closed JSONL decision trace and 10 unit tests.
