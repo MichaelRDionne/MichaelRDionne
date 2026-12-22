@@ -1,6 +1,6 @@
 # Portfolio Walkthrough
 
-This is the fastest path through the public portfolio if you are reviewing it for an interview, consulting conversation, or AI workflow role.
+This is the fastest path through the public clinical-AI safety and evaluation portfolio.
 
 ## 60-Second Review Path
 
@@ -42,7 +42,7 @@ This is the fastest path through the public portfolio if you are reviewing it fo
 - `tremor-ruler`: I know the difference between a measurement-grade number and a
   screening-grade one, and I build the tool to refuse rather than blur that line.
 
-## Interview Framing
+## Architecture Framing
 
 The public portfolio favors small, runnable tools with public tests over broad claims.
 Each repo above ships with unit tests and a CI badge — the demo is not a screenshot, it is
