@@ -10,14 +10,15 @@ The weekly workflow checks the active portfolio repos and regenerates `docs/port
 
 ## Active Portfolio Repos
 
+- `psychbench`
 - `prompt-eval-harness`
+- `clinical-note-eval`
+- `clinical-fhir-triage-service`
 - `clinical-agent-skills`
 - `caption-canary`
+- `intake-manifest`
 - `tremor-ruler`
-- `claude-commands`
-- `ai-site-build-showcase`
 - `medical-ai-consulting-playbook`
-- `Cybersecurity-Portfolio`
 
 ## Weekly Checklist
 

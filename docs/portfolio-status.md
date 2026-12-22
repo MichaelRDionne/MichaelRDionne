@@ -6,13 +6,14 @@ This file is refreshed by the weekly portfolio maintenance workflow. It summariz
 
 | Repo | Role | Last Push | Open Issues | Latest Workflow | License | Homepage |
 | --- | --- | --- | ---: | --- | --- | --- |
+| [psychbench](https://github.com/MichaelRDionne/psychbench) | Longitudinal psychiatric record reconciliation benchmark (v0.1.0) | 2026-12-22 | 0 | completed/success | MIT | - |
 | [prompt-eval-harness](https://github.com/MichaelRDionne/prompt-eval-harness) | Evaluation-first prompt development, live weekly dashboard | 2026-12-22 | 0 | completed/success | MIT | [live](https://michaelrdionne.github.io/prompt-eval-harness/) |
-| [clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills) | Agent skills and slash commands with change-control gates | 2026-12-12 | 0 | completed/success | MIT | - |
+| [clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills) | Agent skills and slash commands with change-control gates | 2026-12-22 | 0 | completed/success | MIT | - |
 | [clinical-note-eval](https://github.com/MichaelRDionne/clinical-note-eval) | 40 synthetic psychiatric notes + formulation-aware dose guardrail | 2026-12-22 | 0 | completed/success | MIT | - |
 | [clinical-fhir-triage-service](https://github.com/MichaelRDionne/clinical-fhir-triage-service) | Containerized FastAPI FHIR R4 clinical safety-gate service | 2026-12-22 | 0 | completed/success | MIT | - |
 | [intake-manifest](https://github.com/MichaelRDionne/intake-manifest) | Deterministic records-intake manifest with a fail-loud count tripwire | 2026-08-15 | 0 | completed/success | MIT | - |
-| [caption-canary](https://github.com/MichaelRDionne/caption-canary) | Silently-failed transcript detection | 2026-12-22 | 0 | queued/pending | MIT | - |
-| [tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler) | Coin-calibrated smartphone-video tremor quantification | 2026-07-28 | 0 | completed/success | MIT | - |
+| [caption-canary](https://github.com/MichaelRDionne/caption-canary) | Silently-failed transcript detection | 2026-12-22 | 0 | completed/success | MIT | - |
+| [tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler) | Coin-calibrated smartphone-video tremor quantification | 2026-12-22 | 0 | completed/success | MIT | - |
 | [claude-commands](https://github.com/MichaelRDionne/claude-commands) | Domain-neutral Claude Code slash commands | 2026-12-01 | 0 | no workflow | MIT | - |
 | [codex-scrub-skill](https://github.com/MichaelRDionne/codex-scrub-skill) | Context checkpointing and clean-restart skill | 2026-08-06 | 0 | no workflow | MIT | - |
 | [ai-site-build-showcase](https://github.com/MichaelRDionne/ai-site-build-showcase) | Live AI-assisted site gallery | 2026-07-28 | 1 | completed/success | MIT | [live](https://michaelrdionne.github.io/ai-site-build-showcase/) |

@@ -16,7 +16,9 @@ Every README in this portfolio opens in plain language and gets more technical a
 
 ## Start here
 
-Five repos carry most of the signal:
+Six repos carry most of the signal:
+
+- **[psychbench](https://github.com/MichaelRDionne/psychbench)** — longitudinal psychiatric record reconciliation benchmark (`v0.1.0`): 20 fully fictional 5-artifact synthetic charts (`10` public `dev` + `10` private SHA-256-committed `held_out`) testing stale MAR drift, ASR phonetic substitution, monitoring prerequisites, abstention, and prompt injection under fail-closed safety gates.
 
 - **[prompt-eval-harness](https://github.com/MichaelRDionne/prompt-eval-harness)** — tests for prompts. Edit a prompt and a fixed set of checks tells you whether the output got worse, before anyone has to eyeball a diff. In the demo, an AI answer that *reads better* than the correct one scores 9%, because it dropped an error code, invented a cause, and blurred the one number that mattered. A weekly job scores a live model and publishes the results, untouched, to a [public dashboard](https://michaelrdionne.github.io/prompt-eval-harness/).
 
@@ -41,7 +43,7 @@ Five repos carry most of the signal:
 - Runnable Python demos with public unit tests and GitHub Actions checks.
 - A [weekly automated eval with a public results dashboard](https://michaelrdionne.github.io/prompt-eval-harness/), a static-site build, and consulting-review visuals.
 - Public safety boundary: synthetic data only, no PHI, no production clinical exports.
-- Fast review path: [`docs/recruiter-quick-scan.md`](docs/recruiter-quick-scan.md) · Walkthrough: [`docs/portfolio-walkthrough.md`](docs/portfolio-walkthrough.md) · Status: [`docs/portfolio-status.md`](docs/portfolio-status.md) · Learning shortlist: [`docs/repo-learning-shortlist.md`](docs/repo-learning-shortlist.md)
+- Fast review path: [`docs/portfolio-overview.md`](docs/portfolio-overview.md) · Walkthrough: [`docs/portfolio-walkthrough.md`](docs/portfolio-walkthrough.md) · Status: [`docs/portfolio-status.md`](docs/portfolio-status.md) · Learning shortlist: [`docs/repo-learning-shortlist.md`](docs/repo-learning-shortlist.md)
 
 ## Visual showcase
 
@@ -66,6 +68,9 @@ Five repos carry most of the signal:
 - **[medical-ai-consulting-playbook](https://github.com/MichaelRDionne/medical-ai-consulting-playbook)** — checklists and templates for deciding whether an AI workflow belongs in a clinic at all: PHI safety, human-review design, model evaluation, and sanitized examples of the clinic-day automation suite I run in my own practice.
 
 ## Work you can verify
+
+- [Longitudinal benchmark](https://github.com/MichaelRDionne/psychbench)
+  — `v0.1.0` pilot: 10 public 5-artifact `dev` charts + 10 private SHA-256-committed `held_out` charts with Wilson 95% CIs and paired McNemar exact tests.
 
 - [AI evaluation](https://github.com/MichaelRDionne/prompt-eval-harness)
   — Compare baseline and hardened prompts against deterministic checks,
