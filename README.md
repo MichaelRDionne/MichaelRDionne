@@ -26,6 +26,8 @@ Six repos carry most of the signal:
 
 - **[tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler)** — measures hand tremor from a smartphone video. A US quarter in the frame is the ruler that converts pixels to millimeters. It reports tremor frequency in Hz, and when the footage can't support a number — clip too short, tracking dropped out, movement not rhythmic — it refuses and names the reason instead of guessing.
 
+- **[aims-ruler](https://github.com/MichaelRDionne/aims-ruler)** — sibling to `tremor-ruler` for irregular movement across the seven AIMS anatomical domains (Items 1–7). Runs full-FPS MediaPipe kinematics with hard-cut/fade masking, rhythmic-tremor flagging, and strict `not_visible` gates for off-camera anatomy, paired with an optional high-FPS peak-burst VLM observer (`gemini-4-neon` for public/non-PHI clips, offline `Qwen3-VL-8B` / `Qwen4-35B-A3B` via `llama.cpp`).
+
 - **[clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills)** — the rulebook I run AI agents under in my own clinical practice, pseudonymized for public reuse. Every hard rule ships with the real incident that created it. MIT — fork and adapt.
 
 - **[clinical-note-eval](https://github.com/MichaelRDionne/clinical-note-eval)** — gold-label extraction eval for psych visit notes. A wrong dose is a fail. 40 synthetic notes (cases 1–10 authored by a board-certified PMHNP; cases 11–40 synthetic expansion), formulation- & depot-aware dose guardrail, no real patients.
@@ -39,6 +41,7 @@ Six repos carry most of the signal:
 [![prompt-eval-harness tests](https://github.com/MichaelRDionne/prompt-eval-harness/actions/workflows/tests.yml/badge.svg)](https://github.com/MichaelRDionne/prompt-eval-harness/actions/workflows/tests.yml)
 [![caption-canary tests](https://github.com/MichaelRDionne/caption-canary/actions/workflows/tests.yml/badge.svg)](https://github.com/MichaelRDionne/caption-canary/actions/workflows/tests.yml)
 [![tremor-ruler tests](https://github.com/MichaelRDionne/tremor-ruler/actions/workflows/tests.yml/badge.svg)](https://github.com/MichaelRDionne/tremor-ruler/actions/workflows/tests.yml)
+[![aims-ruler tests](https://github.com/MichaelRDionne/aims-ruler/actions/workflows/tests.yml/badge.svg)](https://github.com/MichaelRDionne/aims-ruler/actions/workflows/tests.yml)
 
 - Runnable Python demos with public unit tests and GitHub Actions checks.
 - A [weekly automated eval with a public results dashboard](https://michaelrdionne.github.io/prompt-eval-harness/), a static-site build, and consulting-review visuals.
@@ -97,6 +100,11 @@ Six repos carry most of the signal:
 - [Movement analysis](https://github.com/MichaelRDionne/tremor-ruler)
   — Experimental measurement of rhythmic movement with explicit
   signal-quality checks. No diagnostic or screening claims.
+
+- [Irregular movement analysis](https://github.com/MichaelRDionne/aims-ruler)
+  — Multi-region AIMS Items 1–7 kinematics with cut/fade masking,
+  off-camera `not_visible` gating, rhythmic-tremor separation, and
+  optional high-FPS burst VLM observer. No diagnostic claims.
 
 Roadmap detail: [`docs/current-build-roadmap.md`](docs/current-build-roadmap.md) · automated weekly maintenance rules: [`docs/weekly-portfolio-maintenance.md`](docs/weekly-portfolio-maintenance.md)
 

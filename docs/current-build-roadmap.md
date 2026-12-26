@@ -25,6 +25,8 @@ Near-term public build targets.
 
 ## Shipped since the last revision
 
+- `aims-ruler` (`v0.1.0`): shipped multi-region irregular-movement kinematics across AIMS Items 1–7 with cut/dip-to-black masking, strict `not_visible` gates, rhythmic-tremor separation, peak-burst windowing, optional cloud/local VLM observer (`gemini-4-neon`, `local-qwen3-vl`, `local-qwen4-moe`), 13 unit tests, and initial validation on `n=6` public clinical-trial pairs (videos strictly excluded).
+
 - `psychbench` (`v0.2.0`): shipped longitudinal 5-artifact psychiatric reconciliation benchmark (`10` public `dev` + `10` private SHA-256-committed `held_out` charts), parameterized clinical invariant gates, `verify_model_output()` closed-loop verifier, Anthropic/OpenAI/Gemini `eval` CLI, and Wilson 95% CIs + paired McNemar exact tests.
 - `clinical-fhir-triage-service`: added brand-name, oral formulation-specific (`IR`/`SR`/`XL`/`ER`/`DR`), and fail-closed depot/LAI guardrail parity.
 - `prompt-eval-harness`: shipped 30-case `frontier_v2.jsonl` (`15 dev`, `15 held_out`), critical-failure gating, mock-history isolation, and `docs/rejected-prompt-optimization.md`.
