@@ -6,7 +6,8 @@ This file is refreshed by the weekly portfolio maintenance workflow. It summariz
 
 | Repo | Role | Last Push | Open Issues | Latest Workflow | License | Homepage |
 | --- | --- | --- | ---: | --- | --- | --- |
-| [psychbench](https://github.com/MichaelRDionne/psychbench) | Longitudinal psychiatric record reconciliation benchmark (v0.1.0) | 2026-12-22 | 0 | completed/success | MIT | - |
+| [aims-ruler](https://github.com/MichaelRDionne/aims-ruler) | Multi-region AIMS video kinematics with visibility refusal gates (v0.1.2) | 2026-12-31 | 0 | queued/pending | MIT | - |
+| [psychbench](https://github.com/MichaelRDionne/psychbench) | Longitudinal psychiatric record reconciliation benchmark (v0.2.0) | 2026-12-22 | 0 | completed/success | MIT | - |
 | [prompt-eval-harness](https://github.com/MichaelRDionne/prompt-eval-harness) | Evaluation-first prompt development, live weekly dashboard | 2026-12-28 | 0 | completed/success | MIT | [live](https://michaelrdionne.github.io/prompt-eval-harness/) |
 | [clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills) | Agent skills and slash commands with change-control gates | 2026-12-22 | 0 | completed/success | MIT | - |
 | [clinical-note-eval](https://github.com/MichaelRDionne/clinical-note-eval) | 40 synthetic psychiatric notes + formulation-aware dose guardrail | 2026-12-22 | 0 | completed/success | MIT | - |
