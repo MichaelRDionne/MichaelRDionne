@@ -15,11 +15,11 @@ This file is refreshed by the weekly portfolio maintenance workflow. It summariz
 | [intake-manifest](https://github.com/MichaelRDionne/intake-manifest) | Deterministic records-intake manifest with a fail-loud count tripwire | 2026-12-31 | 0 | completed/success | MIT | - |
 | [caption-canary](https://github.com/MichaelRDionne/caption-canary) | Silently-failed transcript detection | 2026-12-31 | 0 | completed/success | MIT | - |
 | [tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler) | Coin-calibrated smartphone-video tremor quantification | 2026-12-31 | 0 | completed/success | MIT | - |
-| [claude-commands](https://github.com/MichaelRDionne/claude-commands) | Domain-neutral Claude Code slash commands | 2026-12-01 | 0 | no workflow | MIT | - |
-| [codex-scrub-skill](https://github.com/MichaelRDionne/codex-scrub-skill) | Context checkpointing and clean-restart skill | 2026-08-06 | 0 | no workflow | MIT | - |
-| [ai-site-build-showcase](https://github.com/MichaelRDionne/ai-site-build-showcase) | Live AI-assisted site gallery | 2026-07-28 | 1 | completed/success | MIT | [live](https://michaelrdionne.github.io/ai-site-build-showcase/) |
+| [claude-commands](https://github.com/MichaelRDionne/claude-commands) | Domain-neutral Claude Code slash commands | 2026-12-31 | 0 | no workflow | MIT | - |
+| [codex-scrub-skill](https://github.com/MichaelRDionne/codex-scrub-skill) | Context checkpointing and clean-restart skill | 2026-12-31 | 0 | no workflow | MIT | - |
+| [ai-site-build-showcase](https://github.com/MichaelRDionne/ai-site-build-showcase) | Live AI-assisted site gallery | 2026-12-31 | 1 | completed/success | MIT | [live](https://michaelrdionne.github.io/ai-site-build-showcase/) |
 | [medical-ai-consulting-playbook](https://github.com/MichaelRDionne/medical-ai-consulting-playbook) | Consulting guardrails and review templates | 2026-12-31 | 0 | completed/success | MIT | - |
-| [windows-second-brain-starter](https://github.com/MichaelRDionne/windows-second-brain-starter) | Windows note-vault and agent bootstrap kit | 2026-12-01 | 0 | no workflow | MIT | - |
+| [windows-second-brain-starter](https://github.com/MichaelRDionne/windows-second-brain-starter) | Windows note-vault and agent bootstrap kit | 2026-12-31 | 0 | no workflow | MIT | - |
 
 ## Weekly Maintenance Rules
 
