@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs" / "portfolio-status.md"
 
 ACTIVE_REPOS = [
+    "aims-ruler",
     "psychbench",
     "prompt-eval-harness",
     "clinical-agent-skills",
@@ -30,7 +31,8 @@ ACTIVE_REPOS = [
 ]
 
 PRIORITY_REPOS = {
-    "psychbench": "Longitudinal psychiatric record reconciliation benchmark (v0.1.0)",
+    "aims-ruler": "Multi-region AIMS video kinematics with visibility refusal gates (v0.1.2)",
+    "psychbench": "Longitudinal psychiatric record reconciliation benchmark (v0.2.0)",
     "prompt-eval-harness": "Evaluation-first prompt development, live weekly dashboard",
     "clinical-agent-skills": "Agent skills and slash commands with change-control gates",
     "clinical-note-eval": "40 synthetic psychiatric notes + formulation-aware dose guardrail",
