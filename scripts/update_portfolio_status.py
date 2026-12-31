@@ -31,7 +31,7 @@ ACTIVE_REPOS = [
 ]
 
 PRIORITY_REPOS = {
-    "aims-ruler": "Multi-region AIMS video kinematics with visibility refusal gates (v0.1.2)",
+    "aims-ruler": "Multi-region AIMS video kinematics with visibility refusal gates (v0.1.3)",
     "psychbench": "Longitudinal psychiatric record reconciliation benchmark (v0.2.0)",
     "prompt-eval-harness": "Evaluation-first prompt development, live weekly dashboard",
     "clinical-agent-skills": "Agent skills and slash commands with change-control gates",

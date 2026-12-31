@@ -5,10 +5,12 @@
 ![Board-Certified Psychiatric NP](https://img.shields.io/badge/BOARD--CERTIFIED_PSYCHIATRIC_NP-0F766E?style=for-the-badge&labelColor=134E4A)
 ![Clinical AI](https://img.shields.io/badge/Clinical_AI-1D4ED8?style=for-the-badge&labelColor=1E3A8A)
 ![Healthcare Ops](https://img.shields.io/badge/Healthcare_Ops-9A3412?style=for-the-badge&labelColor=7C2D12)
-![Synthetic Data Only](https://img.shields.io/badge/Synthetic_Data_Only-15803D?style=for-the-badge&labelColor=166534)
+![No PHI in Any Repo](https://img.shields.io/badge/No_PHI_in_Any_Repo-15803D?style=for-the-badge&labelColor=166534)
 ![Human in the Loop](https://img.shields.io/badge/Human_in_the_Loop-B45309?style=for-the-badge&labelColor=92400E)
 
-I'm a psychiatric nurse practitioner who writes code. By day I see patients. The rest of the time I build the tools I wish my workday came with: a script that proves every record in an archive was actually read, a canary that catches an AI transcript quietly swapping "clozapine" for "close a pin," a test harness that scores prompt edits the way a test suite scores code edits.
+I'm a psychiatric nurse practitioner who writes code. By day I see patients. The rest of the time I build the tools I wish my workday came with: a script that accounts for every archive entry and identifies files that could not be processed, a canary that catches an AI transcript quietly swapping "clozapine" for "close a pin," and a test harness that scores prompt edits the way a test suite scores code edits.
+
+Canonical clinical-AI research mirrors live under **[ReforgePsychiatry](https://github.com/ReforgePsychiatry)** (Reforge Clinical AI Research).
 
 The thread through all of it is simple. AI should carry the busywork, and the human keeps the final call. Most of what I publish here is about making that rule enforceable instead of aspirational.
 
@@ -16,19 +18,19 @@ Every README in this portfolio opens in plain language and gets more technical a
 
 ## Start here
 
-Six repos carry most of the signal:
+Seven repos carry most of the signal:
 
-- **[psychbench](https://github.com/MichaelRDionne/psychbench)** — longitudinal psychiatric record reconciliation benchmark (`v0.1.0`): 20 fully fictional 5-artifact synthetic charts (`10` public `dev` + `10` private SHA-256-committed `held_out`) testing stale MAR drift, ASR phonetic substitution, monitoring prerequisites, abstention, and prompt injection under fail-closed safety gates.
+- **[psychbench](https://github.com/MichaelRDionne/psychbench)** — longitudinal psychiatric record reconciliation benchmark (`v0.2.0`): 20 fully fictional 5-artifact synthetic charts (`10` public `dev` + `10` private SHA-256-committed `held_out`) testing stale MAR drift, ASR phonetic substitution, monitoring prerequisites, abstention, and prompt injection under fail-closed safety gates.
 
 - **[prompt-eval-harness](https://github.com/MichaelRDionne/prompt-eval-harness)** — tests for prompts. Edit a prompt and a fixed set of checks tells you whether the output got worse, before anyone has to eyeball a diff. In the demo, an AI answer that *reads better* than the correct one scores 9%, because it dropped an error code, invented a cause, and blurred the one number that mattered. A weekly job scores a live model and publishes the results, untouched, to a [public dashboard](https://michaelrdionne.github.io/prompt-eval-harness/).
 
 - **[caption-canary](https://github.com/MichaelRDionne/caption-canary)** — catches machine transcripts that fail silently: fluent output with the domain vocabulary quietly replaced by phonetic soundalikes ("close a pin" for clozapine). Scores output against the domain vocabulary its topic predicts, with collision shields for sibling drug classes and strict non-zero exits for unhandled acoustic drift. Stdlib only.
 
-- **[tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler)** — measures hand tremor from a smartphone video. A US quarter in the frame is the ruler that converts pixels to millimeters. It reports tremor frequency in Hz, and when the footage can't support a number — clip too short, tracking dropped out, movement not rhythmic — it refuses and names the reason instead of guessing.
+- **[tremor-ruler](https://github.com/MichaelRDionne/tremor-ruler)** — experimental smartphone-video tremor quantification with coin calibration (US quarter) and explicit refusal gates when footage cannot support a number. Not a medical device; no diagnostic or screening claims.
 
-- **[aims-ruler](https://github.com/MichaelRDionne/aims-ruler)** — sibling to `tremor-ruler` for irregular movement across the seven AIMS anatomical domains (Items 1–7). Runs full-FPS MediaPipe kinematics with hard-cut/fade masking, rhythmic-tremor flagging, and strict `not_visible` gates for off-camera anatomy, paired with an optional high-FPS peak-burst VLM observer (`gemini-4-neon` for public/non-PHI clips, offline `Qwen3-VL-8B` / `Qwen4-35B-A3B` via `llama.cpp`).
+- **[aims-ruler](https://github.com/MichaelRDionne/aims-ruler)** — sibling to `tremor-ruler` for irregular movement across the seven AIMS anatomical domains (Items 1–7, `v0.1.3`). Runs full-FPS MediaPipe kinematics with hard-cut/fade masking, rhythmic-tremor flagging, and strict `not_visible` gates for off-camera anatomy, paired with an optional high-FPS peak-burst VLM observer (`gemini-2.5-pro` / `gpt-4.1` gated by `AIMS_RULER_PUBLIC_DIRS` + `--attest-public-non-phi`, plus offline `Qwen3-VL-8B` via `llama.cpp`).
 
-- **[clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills)** — the rulebook I run AI agents under in my own clinical practice, pseudonymized for public reuse. Every hard rule ships with the real incident that created it. MIT — fork and adapt.
+- **[clinical-agent-skills](https://github.com/MichaelRDionne/clinical-agent-skills)** — generalized, pseudonymized agent rulebook and change-control patterns for human-supervised workflows. Every hard rule ships with the incident pattern that motivated it. MIT — fork and adapt.
 
 - **[clinical-note-eval](https://github.com/MichaelRDionne/clinical-note-eval)** — gold-label extraction eval for psych visit notes. A wrong dose is a fail. 40 synthetic notes (cases 1–10 authored by a board-certified PMHNP; cases 11–40 synthetic expansion), formulation- & depot-aware dose guardrail, no real patients.
 
@@ -45,7 +47,7 @@ Six repos carry most of the signal:
 
 - Runnable Python demos with public unit tests and GitHub Actions checks.
 - A [weekly automated eval with a public results dashboard](https://michaelrdionne.github.io/prompt-eval-harness/), a static-site build, and consulting-review visuals.
-- Public safety boundary: synthetic data only, no PHI, no production clinical exports.
+- Public safety boundary: **no PHI in any repo** — see **Data provenance & safety boundary** below.
 - Fast review path: [`docs/portfolio-overview.md`](docs/portfolio-overview.md) · Walkthrough: [`docs/portfolio-walkthrough.md`](docs/portfolio-walkthrough.md) · Status: [`docs/portfolio-status.md`](docs/portfolio-status.md) · Learning shortlist: [`docs/repo-learning-shortlist.md`](docs/repo-learning-shortlist.md)
 
 ## Visual showcase
@@ -73,7 +75,7 @@ Six repos carry most of the signal:
 ## Work you can verify
 
 - [Longitudinal benchmark](https://github.com/MichaelRDionne/psychbench)
-  — `v0.1.0` pilot: 10 public 5-artifact `dev` charts + 10 private SHA-256-committed `held_out` charts with Wilson 95% CIs and paired McNemar exact tests.
+  — `v0.2.0` pilot: 10 public 5-artifact `dev` charts + 10 private SHA-256-committed `held_out` charts with Wilson 95% CIs and paired McNemar exact tests.
 
 - [AI evaluation](https://github.com/MichaelRDionne/prompt-eval-harness)
   — Compare baseline and hardened prompts against deterministic checks,
@@ -116,6 +118,9 @@ Roadmap detail: [`docs/current-build-roadmap.md`](docs/current-build-roadmap.md)
 - I like small tools that turn messy work into clear queues, summaries that show their uncertainty, and lightweight prototypes that prove an idea before a team overbuilds it.
 - I am especially interested in AI systems for healthcare operations, clinician productivity, and workflow evaluation.
 
-## Safety boundary
+## Data provenance & safety boundary
 
-Public repositories use synthetic or generalized examples only. I do not publish patient data, private clinical records, production credentials, private operational exports, or vendor-specific internal workflows. Full internal versions of the clinical tooling stay private.
+- **No PHI in any repository:** Zero patient data, private clinical records, production credentials, private operational exports, or vendor-specific internal workflows appear anywhere in this portfolio or in [`ReforgePsychiatry`](https://github.com/ReforgePsychiatry).
+- **Synthetic & fictional datasets (`psychbench`, `clinical-note-eval`, `clinical-fhir-triage-service`, `prompt-eval-harness`, `caption-canary`, `intake-manifest`):** Written from scratch with fictional records and transcripts.
+- **Public non-PHI research media & self-recording (`aims-ruler`, `tremor-ruler`):** No videos or frames are committed to GitHub. Local exploratory runs used publicly available clinical-trial demonstration clips (`aims-ruler`, gitignored) and a single author self-recording (`tremor-ruler`, unversioned). Neither repository is a medical device or clinical validation study.
+- **Generalized workflow patterns (`clinical-agent-skills`, `medical-ai-consulting-playbook`):** Pseudonymized engineering patterns and educational checklists — not legal/HIPAA advice or a BAA. Full internal versions stay private.

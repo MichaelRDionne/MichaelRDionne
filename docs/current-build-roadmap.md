@@ -25,7 +25,7 @@ Near-term public build targets.
 
 ## Shipped since the last revision
 
-- `aims-ruler` (`v0.1.2`): shipped multi-region irregular-movement kinematics across AIMS Items 1–7 with cut/dip-to-black masking, strict `not_visible` gates, rhythmic-tremor separation, peak-burst windowing, fail-closed trusted-device cloud-egress airlock, streak-based head-ROI hysteresis, optional cloud/local VLM observer (`gemini-4-neon`, `local-qwen3-vl`, `local-qwen4-moe`), 43 unit tests, and validation on `n=6` public clinical-trial pairs (videos strictly excluded).
+- `aims-ruler` (`v0.1.3`): shipped multi-region irregular-movement kinematics across AIMS Items 1–7 with cut/dip-to-black masking, strict `not_visible` gates, rhythmic-tremor separation, peak-burst windowing, two-layer cloud-egress guard (`AIMS_RULER_PUBLIC_DIRS` + `--attest-public-non-phi` plus storage-location/device checks), streak-based head-ROI hysteresis, optional cloud/local VLM observer (`gemini-2.5-pro`, `gpt-4.1`, `local-qwen3-vl`, optional unbenchmarked `local-qwen4-moe`), 46 unit tests, and exploratory engineering evaluation on `n=6` public clinical-trial pairs (videos strictly excluded).
 
 - `psychbench` (`v0.2.0`): shipped longitudinal 5-artifact psychiatric reconciliation benchmark (`10` public `dev` + `10` private SHA-256-committed `held_out` charts), parameterized clinical invariant gates, `verify_model_output()` closed-loop verifier, Anthropic/OpenAI/Gemini `eval` CLI, and Wilson 95% CIs + paired McNemar exact tests.
 - `clinical-fhir-triage-service`: added brand-name, oral formulation-specific (`IR`/`SR`/`XL`/`ER`/`DR`), and fail-closed depot/LAI guardrail parity.
